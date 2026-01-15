@@ -24,10 +24,10 @@ export default function Programs() {
       image: highSchoolImage
     },
     {
-      title: "Governance & Policy Summit",
-      category: "Civic Education",
-      description: "An annual conference bringing together youth leaders and policymakers to discuss national issues and youth contribution to governance.",
-      outcomes: ["Policy awareness", "Networking with leaders", "Advocacy skills"],
+      title: "High Growth Masterclass",
+      category: "Professional Development",
+      description: "A premier training program focusing on leadership, 21st Century competencies, and Entrepreneurship to prepare youth for high-impact careers.",
+      outcomes: ["Leadership skills", "Entrepreneurial mindset", "21st Century competencies"],
       image: summitImage
     },
     {
