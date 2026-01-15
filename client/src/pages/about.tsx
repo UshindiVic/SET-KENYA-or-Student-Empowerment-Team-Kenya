@@ -6,11 +6,13 @@ import victorImage from "@assets/IMG_2904-Photoroom_1768513659093.png";
 import joyceImage from "@assets/IMG-20251222-WA0126_1768518102618.jpg";
 import mosesImage from "@assets/musir_1768518169453.png";
 import abigaelImage from "@assets/WhatsApp_Image_2026-01-16_at_02.14.53_1768518927031.jpeg";
+import stacyImage from "@assets/STACY_1768519910706.jpg";
 
 export default function About() {
   const leaders = [
     { name: "Victor Frankline", position: "President", image: victorImage },
     { name: "Joyce Wanjala", position: "Vice President", image: joyceImage },
+    { name: "Stacy Kweto", position: "Secretary", image: stacyImage },
     { name: "Moses Tsiavoga", position: "Programs Director", image: mosesImage },
     { name: "Abigael Edina", position: "Treasurer", image: abigaelImage },
   ];
@@ -86,13 +88,25 @@ export default function About() {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-8">
             {leaders.map((leader, i) => (
               <div key={i} className="text-center group">
                 <div className="w-48 h-48 mx-auto bg-slate-100 rounded-2xl mb-6 overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-500 border border-slate-200 relative">
                   {leader.image ? (
                     <>
-                      {leader.name === "Moses Tsiavoga" ? (
+                      {leader.name === "Stacy Kweto" ? (
+                        <div className="relative w-full h-full">
+                          <img 
+                            src={leader.image} 
+                            alt={leader.name} 
+                            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" 
+                            style={{ 
+                              filter: "brightness(1.18) contrast(1.05)",
+                              objectPosition: "50% 20%" 
+                            }}
+                          />
+                        </div>
+                      ) : leader.name === "Moses Tsiavoga" ? (
                         <div className="relative w-full h-full bg-slate-100">
                           <img 
                             src={leader.image} 
@@ -113,7 +127,7 @@ export default function About() {
                   )}
                 </div>
                 <h4 className="text-xl font-bold text-slate-900">{leader.name}</h4>
-                <p className="text-primary font-medium">{leader.position}</p>
+                <p className="text-primary font-medium uppercase tracking-wider text-xs mt-1">{leader.position}</p>
               </div>
             ))}
           </div>
