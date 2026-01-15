@@ -6,6 +6,7 @@ import programImage from "@assets/generated_images/african_youth_mentorship_work
 import highSchoolImage from "@assets/Debbie1_1768516603050.jpg";
 import summitImage from "@assets/ES_main_1768516829861.jpg";
 import bootcampImage from "@assets/joo_2_1768517022201.jpg";
+import cleanupImage from "@assets/cleanup_1768517623653.jpg";
 
 export default function Programs() {
   const programs = [
@@ -36,6 +37,13 @@ export default function Programs() {
       description: "Equipping young people with essential digital skills including coding, digital marketing, and data literacy for the modern job market.",
       outcomes: ["Technical skills", "Career readiness", "Digital certification"],
       image: bootcampImage
+    },
+    {
+      title: "Community Service & Market Cleanup",
+      category: "Civic Engagement",
+      description: "Instilling a sense of responsibility and servant leadership through regular community service initiatives. Our market cleanup exercises mobilize youth to take pride in their local environment, promoting hygiene and sustainable living while building stronger community bonds.",
+      outcomes: ["Servant Leadership", "Community Bonding", "Environmental Awareness", "Civic Duty"],
+      image: cleanupImage
     }
   ];
 
