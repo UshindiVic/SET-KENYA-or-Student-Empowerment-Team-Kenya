@@ -102,9 +102,9 @@ export default function About() {
                             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" 
                             style={{ 
                               filter: "brightness(1.18) contrast(1.05)",
-                              objectPosition: "50% 18%",
+                              objectPosition: "50% 24%",
                               transform: "scale(2.2)",
-                              transformOrigin: "50% 18%"
+                              transformOrigin: "50% 24%"
                             }}
                           />
                         </div>
