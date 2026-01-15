@@ -7,6 +7,7 @@ import joyceImage from "@assets/IMG-20251222-WA0126_1768518102618.jpg";
 import mosesImage from "@assets/musir_1768518169453.png";
 import abigaelImage from "@assets/WhatsApp_Image_2026-01-16_at_02.14.53_1768518927031.jpeg";
 import stacyImage from "@assets/STACY_1768520288054.jpg";
+import clayImage from "@assets/clay_1768520492843.jpg";
 
 export default function About() {
   const leaders = [
@@ -15,6 +16,7 @@ export default function About() {
     { name: "Stacy Kweto", position: "Secretary", image: stacyImage },
     { name: "Moses Tsiavoga", position: "Programs Director", image: mosesImage },
     { name: "Abigael Edina", position: "Treasurer", image: abigaelImage },
+    { name: "CasperClay Simiyu", position: "Media & Communications Director", image: clayImage },
   ];
 
   return (
@@ -88,13 +90,26 @@ export default function About() {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {leaders.map((leader, i) => (
               <div key={i} className="text-center group">
                 <div className="w-48 h-48 mx-auto bg-slate-100 rounded-2xl mb-6 overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-500 border border-slate-200 relative">
                   {leader.image ? (
                     <>
-                      {leader.name === "Stacy Kweto" ? (
+                      {leader.name === "CasperClay Simiyu" ? (
+                        <div className="relative w-full h-full">
+                          <img 
+                            src={leader.image} 
+                            alt={leader.name} 
+                            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" 
+                            style={{ 
+                              objectPosition: "50% 10%",
+                              transform: "scale(1.4)",
+                              transformOrigin: "50% 10%"
+                            }}
+                          />
+                        </div>
+                      ) : leader.name === "Stacy Kweto" ? (
                         <div className="relative w-full h-full">
                           <img 
                             src={leader.image} 
