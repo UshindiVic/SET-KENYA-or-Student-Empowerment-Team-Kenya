@@ -1,8 +1,17 @@
 import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
-import { Check } from "lucide-react";
+import { Check, Users } from "lucide-react";
+
+import victorImage from "@assets/IMG_2904-Photoroom_1768513659093.png";
 
 export default function About() {
+  const leaders = [
+    { name: "Victor Frankline", position: "President", image: victorImage },
+    { name: "Leader Name", position: "National Secretary", image: null },
+    { name: "Leader Name", position: "Finance Director", image: null },
+    { name: "Leader Name", position: "Program Director", image: null },
+  ];
+
   return (
     <Layout>
       {/* Header */}
@@ -85,13 +94,19 @@ export default function About() {
           </div>
           
           <div className="grid md:grid-cols-4 gap-8">
-            {[1, 2, 3, 4].map((i) => (
+            {leaders.map((leader, i) => (
               <div key={i} className="text-center group">
-                <div className="w-40 h-40 mx-auto bg-slate-100 rounded-full mb-6 overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
-                  {/* Placeholder for team headshots */}
+                <div className="w-48 h-48 mx-auto bg-slate-100 rounded-2xl mb-6 overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-500 border border-slate-200">
+                  {leader.image ? (
+                    <img src={leader.image} alt={leader.name} className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500" />
+                  ) : (
+                    <div className="w-full h-full flex items-center justify-center bg-primary/5 text-primary/20">
+                      <Users size={48} />
+                    </div>
+                  )}
                 </div>
-                <h4 className="text-xl font-bold text-slate-900">Leader Name</h4>
-                <p className="text-primary font-medium">Position Title</p>
+                <h4 className="text-xl font-bold text-slate-900">{leader.name}</h4>
+                <p className="text-primary font-medium">{leader.position}</p>
               </div>
             ))}
           </div>
