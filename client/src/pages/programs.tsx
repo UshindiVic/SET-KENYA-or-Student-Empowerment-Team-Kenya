@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
+import highSchoolImage from "@assets/Debbie1_1768516603050.jpg";
 
 export default function Programs() {
   const programs = [
@@ -18,7 +19,7 @@ export default function Programs() {
       category: "Outreach",
       description: "University students visit high schools to provide career guidance, academic motivation, and life skills training to teenagers.",
       outcomes: ["Community service hours", "Public speaking", "Mentorship experience"],
-      image: null
+      image: highSchoolImage
     },
     {
       title: "Governance & Policy Summit",
