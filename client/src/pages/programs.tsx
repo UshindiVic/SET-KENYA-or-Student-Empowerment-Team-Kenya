@@ -26,8 +26,8 @@ export default function Programs() {
     {
       title: "High Growth Masterclass",
       category: "Professional Development",
-      description: "A premier training program focusing on leadership, 21st Century competencies, and Entrepreneurship to prepare youth for high-impact careers.",
-      outcomes: ["Leadership skills", "Entrepreneurial mindset", "21st Century competencies"],
+      description: "A premier training program focusing on leadership, 21st Century competencies, and Entrepreneurship. This masterclass delves deep into Youth and Governance, Personal Branding, and critical matters of national interest and policy, equipping young leaders with the strategic mindset needed for high-impact careers and civic contribution.",
+      outcomes: ["Leadership & Governance", "Entrepreneurial Mindset", "Personal Branding", "Policy Awareness"],
       image: summitImage
     },
     {
