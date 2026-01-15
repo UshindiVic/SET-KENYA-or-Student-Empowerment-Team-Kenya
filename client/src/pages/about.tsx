@@ -3,11 +3,12 @@ import { Button } from "@/components/ui/button";
 import { Check, Users } from "lucide-react";
 
 import victorImage from "@assets/IMG_2904-Photoroom_1768513659093.png";
+import joyceImage from "@assets/IMG-20251222-WA0126_1768518102618.jpg";
 
 export default function About() {
   const leaders = [
     { name: "Victor Frankline", position: "President", image: victorImage },
-    { name: "Leader Name", position: "National Secretary", image: null },
+    { name: "Joyce Wanjala", position: "Vice President", image: joyceImage },
     { name: "Leader Name", position: "Finance Director", image: null },
     { name: "Leader Name", position: "Program Director", image: null },
   ];
