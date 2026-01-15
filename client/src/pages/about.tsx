@@ -91,10 +91,19 @@ export default function About() {
                 <div className="w-48 h-48 mx-auto bg-slate-100 rounded-2xl mb-6 overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-500 border border-slate-200 relative">
                   {leader.image ? (
                     <>
-                      {leader.name === "Moses Tsiavoga" && (
-                        <div className="absolute inset-0 bg-slate-900/40 mix-blend-multiply z-10" />
+                      {leader.name === "Moses Tsiavoga" ? (
+                        <div className="relative w-full h-full bg-slate-100">
+                          <img 
+                            src={leader.image} 
+                            alt={leader.name} 
+                            className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500" 
+                            style={{ filter: "brightness(1.1) contrast(1.1)" }}
+                          />
+                          <div className="absolute inset-0 bg-slate-200/40 mix-blend-overlay pointer-events-none" />
+                        </div>
+                      ) : (
+                        <img src={leader.image} alt={leader.name} className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500" />
                       )}
-                      <img src={leader.image} alt={leader.name} className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500 relative z-0" />
                     </>
                   ) : (
                     <div className="w-full h-full flex items-center justify-center bg-primary/5 text-primary/20">
