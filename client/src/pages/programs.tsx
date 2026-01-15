@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Badge } from "@/components/ui/badge";
 import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
 import highSchoolImage from "@assets/Debbie1_1768516603050.jpg";
+import summitImage from "@assets/ES_main_1768516829861.jpg";
 
 export default function Programs() {
   const programs = [
@@ -26,7 +27,7 @@ export default function Programs() {
       category: "Civic Education",
       description: "An annual conference bringing together youth leaders and policymakers to discuss national issues and youth contribution to governance.",
       outcomes: ["Policy awareness", "Networking with leaders", "Advocacy skills"],
-      image: null
+      image: summitImage
     },
     {
       title: "Digital Skills Bootcamp",
