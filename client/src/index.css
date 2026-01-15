@@ -46,62 +46,58 @@
 }
 
 :root {
-  /* Clean, Professional Foundation */
+  /* Branding Colors from Kit */
   --background: 0 0% 100%;
-  --foreground: 222 47% 11%; /* Dark Blue-Black */
+  --foreground: 231 100% 10%; /* Very Dark Navy */
 
-  /* Primary: Bold Kenyan Emerald/Teal (Growth, Youth) */
-  --primary: 158 52% 38%;
+  /* Navy Blue (Dominant in Kit) */
+  --primary: 231 100% 25%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary: Solar Orange/Gold (Energy, Hope) */
-  --secondary: 25 95% 53%;
+  /* Sky Blue (Secondary in Kit) */
+  --secondary: 199 89% 50%;
   --secondary-foreground: 0 0% 100%;
 
-  /* Cards & UI Elements */
+  /* Yellow (Highlight/Accent in Kit) */
+  --accent: 58 100% 50%;
+  --accent-foreground: 231 100% 10%;
+
+  /* UI Elements */
   --card: 0 0% 100%;
-  --card-foreground: 222 47% 11%;
+  --card-foreground: 231 100% 10%;
   
   --popover: 0 0% 100%;
-  --popover-foreground: 222 47% 11%;
+  --popover-foreground: 231 100% 10%;
 
-  /* Muted Tones for Hierarchy */
   --muted: 210 40% 96.1%;
   --muted-foreground: 215.4 16.3% 46.9%;
-
-  /* Accents */
-  --accent: 210 40% 96.1%;
-  --accent-foreground: 222.2 47.4% 11.2%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 210 40% 98%;
 
   --border: 214.3 31.8% 91.4%;
   --input: 214.3 31.8% 91.4%;
-  --ring: 158 52% 38%; /* Matches Primary */
+  --ring: 231 100% 25%;
 }
 
 .dark {
-  --background: 222 47% 11%;
+  --background: 231 100% 5%;
   --foreground: 210 40% 98%;
 
-  --card: 222 47% 11%;
+  --card: 231 100% 8%;
   --card-foreground: 210 40% 98%;
 
-  --popover: 222 47% 11%;
+  --popover: 231 100% 8%;
   --popover-foreground: 210 40% 98%;
 
-  --primary: 158 52% 38%;
-  --primary-foreground: 222 47.4% 11.2%;
+  --primary: 231 100% 35%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 25 95% 53%;
-  --secondary-foreground: 222 47.4% 11.2%;
+  --secondary: 199 89% 50%;
+  --secondary-foreground: 231 100% 10%;
 
-  --muted: 217.2 32.6% 17.5%;
-  --muted-foreground: 215 20.2% 65.1%;
-
-  --accent: 217.2 32.6% 17.5%;
-  --accent-foreground: 210 40% 98%;
+  --accent: 58 100% 50%;
+  --accent-foreground: 231 100% 10%;
 
   --destructive: 0 62.8% 30.6%;
   --destructive-foreground: 210 40% 98%;
