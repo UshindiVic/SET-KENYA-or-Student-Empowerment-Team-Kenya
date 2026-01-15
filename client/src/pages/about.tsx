@@ -5,13 +5,14 @@ import { Check, Users } from "lucide-react";
 import victorImage from "@assets/IMG_2904-Photoroom_1768513659093.png";
 import joyceImage from "@assets/IMG-20251222-WA0126_1768518102618.jpg";
 import mosesImage from "@assets/musir_1768518169453.png";
+import abigaelImage from "@assets/WhatsApp_Image_2026-01-16_at_02.14.53_1768518927031.jpeg";
 
 export default function About() {
   const leaders = [
     { name: "Victor Frankline", position: "President", image: victorImage },
     { name: "Joyce Wanjala", position: "Vice President", image: joyceImage },
     { name: "Moses Tsiavoga", position: "Programs Director", image: mosesImage },
-    { name: "Leader Name", position: "Finance Director", image: null },
+    { name: "Abigael Edina", position: "Treasurer", image: abigaelImage },
   ];
 
   return (
