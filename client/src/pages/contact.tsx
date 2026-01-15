@@ -50,7 +50,9 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Call Us</h4>
-                    <p className="text-slate-600">0758 276 409</p>
+                    <p className="text-slate-600">
+                      <a href="tel:+254758276409" className="hover:text-primary transition-colors">+254 758 276 409</a>
+                    </p>
                   </div>
                 </div>
               </div>
