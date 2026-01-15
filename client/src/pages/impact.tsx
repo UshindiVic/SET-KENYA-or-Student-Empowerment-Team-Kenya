@@ -31,7 +31,7 @@ export default function Impact() {
                <div className="text-slate-600 font-medium">School Visits</div>
              </div>
              <div className="text-center p-8 bg-slate-50 rounded-2xl">
-               <div className="text-4xl md:text-5xl font-heading font-bold text-blue-600 mb-2">5,000+</div>
+               <div className="text-4xl md:text-5xl font-heading font-bold text-blue-600 mb-2">20,000+</div>
                <div className="text-slate-600 font-medium">Youth Members</div>
              </div>
              <div className="text-center p-8 bg-slate-50 rounded-2xl">

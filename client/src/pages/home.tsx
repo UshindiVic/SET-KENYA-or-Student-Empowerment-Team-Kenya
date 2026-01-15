@@ -206,7 +206,7 @@ export default function Home() {
               <div className="text-primary-foreground/80 font-medium">Partner Institutions</div>
             </div>
             <div>
-              <div className="text-5xl font-heading font-bold mb-2">2k+</div>
+              <div className="text-5xl font-heading font-bold mb-2">20k+</div>
               <div className="text-primary-foreground/80 font-medium">Students Mentored</div>
             </div>
             <div>
