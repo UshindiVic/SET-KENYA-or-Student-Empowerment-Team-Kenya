@@ -1,7 +1,7 @@
 import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Users, GraduationCap, Globe, CheckCircle2, CalendarDays, MapPin, Smartphone } from "lucide-react";
+import { ArrowRight, Users, GraduationCap, Globe, CheckCircle2, CalendarDays, MapPin, Smartphone, Heart } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import heroImage from "@assets/generated_images/group_of_young_african_leaders_in_a_modern_collaborative_space.png";
@@ -131,8 +131,7 @@ export default function Home() {
           )}
         </DialogContent>
       </Dialog>
-  return (
-    <Layout>
+
       {/* Hero Section */}
       <section className="relative h-[90vh] flex items-center overflow-hidden">
         {/* Background Image with Overlay */}
