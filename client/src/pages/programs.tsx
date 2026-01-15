@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
 import highSchoolImage from "@assets/Debbie1_1768516603050.jpg";
 import summitImage from "@assets/ES_main_1768516829861.jpg";
+import bootcampImage from "@assets/joo_2_1768517022201.jpg";
 
 export default function Programs() {
   const programs = [
@@ -34,7 +35,7 @@ export default function Programs() {
       category: "Capacity Building",
       description: "Equipping young people with essential digital skills including coding, digital marketing, and data literacy for the modern job market.",
       outcomes: ["Technical skills", "Career readiness", "Digital certification"],
-      image: null
+      image: bootcampImage
     }
   ];
 
