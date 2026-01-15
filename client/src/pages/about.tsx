@@ -4,13 +4,14 @@ import { Check, Users } from "lucide-react";
 
 import victorImage from "@assets/IMG_2904-Photoroom_1768513659093.png";
 import joyceImage from "@assets/IMG-20251222-WA0126_1768518102618.jpg";
+import mosesImage from "@assets/musir_1768518169453.png";
 
 export default function About() {
   const leaders = [
     { name: "Victor Frankline", position: "President", image: victorImage },
     { name: "Joyce Wanjala", position: "Vice President", image: joyceImage },
+    { name: "Moses Tsiavoga", position: "Programs Director", image: mosesImage },
     { name: "Leader Name", position: "Finance Director", image: null },
-    { name: "Leader Name", position: "Program Director", image: null },
   ];
 
   return (
@@ -87,9 +88,14 @@ export default function About() {
           <div className="grid md:grid-cols-4 gap-8">
             {leaders.map((leader, i) => (
               <div key={i} className="text-center group">
-                <div className="w-48 h-48 mx-auto bg-slate-100 rounded-2xl mb-6 overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-500 border border-slate-200">
+                <div className="w-48 h-48 mx-auto bg-slate-100 rounded-2xl mb-6 overflow-hidden shadow-md group-hover:shadow-xl transition-all duration-500 border border-slate-200 relative">
                   {leader.image ? (
-                    <img src={leader.image} alt={leader.name} className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500" />
+                    <>
+                      {leader.name === "Moses Tsiavoga" && (
+                        <div className="absolute inset-0 bg-slate-900/40 mix-blend-multiply z-10" />
+                      )}
+                      <img src={leader.image} alt={leader.name} className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500 relative z-0" />
+                    </>
                   ) : (
                     <div className="w-full h-full flex items-center justify-center bg-primary/5 text-primary/20">
                       <Users size={48} />
