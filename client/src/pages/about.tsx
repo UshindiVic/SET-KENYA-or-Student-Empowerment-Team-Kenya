@@ -32,28 +32,18 @@ export default function About() {
       {/* Mission/Vision */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid md:grid-cols-3 gap-12">
+          <div className="grid md:grid-cols-2 gap-12">
             <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-lg">
               <h3 className="text-2xl font-bold text-slate-900 mb-4">Our Vision</h3>
               <p className="text-slate-600 leading-relaxed">
-                To be the premier youth organization in Africa that nurtures transformative leaders for sustainable development.
+                To empower the students and youths into realizing their full potential as members of the society.
               </p>
             </div>
             <div className="bg-primary p-8 rounded-2xl border border-primary shadow-lg text-white">
               <h3 className="text-2xl font-bold mb-4">Our Mission</h3>
               <p className="text-white/90 leading-relaxed">
-                To empower students and youth through mentorship, capacity building, and governance training to take up leadership roles with integrity and competence.
+                To holistically take part in national development, by sensitizing and motivating students and youths into pursuing their due purpose in life through informed career choices.
               </p>
-            </div>
-            <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-lg">
-              <h3 className="text-2xl font-bold text-slate-900 mb-4">Core Values</h3>
-              <ul className="space-y-2 text-slate-600">
-                <li className="flex items-center gap-2"><Check className="text-secondary w-5 h-5" /> Integrity</li>
-                <li className="flex items-center gap-2"><Check className="text-secondary w-5 h-5" /> Innovation</li>
-                <li className="flex items-center gap-2"><Check className="text-secondary w-5 h-5" /> Inclusivity</li>
-                <li className="flex items-center gap-2"><Check className="text-secondary w-5 h-5" /> Excellence</li>
-                <li className="flex items-center gap-2"><Check className="text-secondary w-5 h-5" /> Servant Leadership</li>
-              </ul>
             </div>
           </div>
         </div>
