@@ -28,18 +28,18 @@ export default function Home() {
           <div className="max-w-3xl animate-in slide-in-from-left-10 duration-700 fade-in">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-accent font-bold text-sm mb-6 backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
-              The Elevate Summit 2026 • March 21st
+              Leading the Future of Kenya
             </div>
             <h1 className="text-5xl md:text-7xl font-heading font-bold text-white leading-[1.1] mb-6">
               Empowering <span className="text-secondary">Youth</span> to Lead with Purpose
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-xl leading-relaxed">
-              Equipping the Youth as Thought Leaders in Business, Innovation and Leadership. Join us at iPIC for Edition 2 of The Elevate Summit.
+              SET KENYA is building a generation of ethical, competent, and visionary leaders through mentorship, governance training, and community impact.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/get-involved">
                 <Button size="lg" className="bg-secondary hover:bg-secondary/90 text-white font-bold text-lg px-8 py-6 rounded-full">
-                  Register for Summit
+                  Join the Movement
                 </Button>
               </Link>
               <Link href="/about">
