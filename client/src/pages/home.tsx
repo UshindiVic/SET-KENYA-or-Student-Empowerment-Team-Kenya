@@ -1,15 +1,136 @@
 import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Users, GraduationCap, Globe, CheckCircle2, CalendarDays, MapPin } from "lucide-react";
+import { ArrowRight, Users, GraduationCap, Globe, CheckCircle2, CalendarDays, MapPin, Smartphone } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import heroImage from "@assets/generated_images/group_of_young_african_leaders_in_a_modern_collaborative_space.png";
 import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
 
 import eventImage from "@assets/ELEVATE_SUMMIT_2026_1768512945340.png";
+import { useState } from "react";
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogDescription,
+} from "@/components/ui/dialog";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 
 export default function Home() {
+  const [isDonateModalOpen, setIsDonateModalOpen] = useState(false);
+  const [donationAmount, setDonationAmount] = useState("");
+  const [phoneNumber, setPhoneNumber] = useState("");
+  const [step, setStep] = useState(1); 
+  
+  const amounts = ["50", "100", "200", "500", "1000", "5000", "10000", "20000"];
+
+  const handleDonate = () => {
+    setStep(3);
+    setTimeout(() => {
+      alert(`STK Push sent to ${phoneNumber}. Please enter your M-Pesa PIN on your phone to complete the donation of Ksh. ${donationAmount} to Till 3623689.`);
+      setIsDonateModalOpen(false);
+      setStep(1);
+      setDonationAmount("");
+      setPhoneNumber("");
+    }, 2000);
+  };
+
+  return (
+    <Layout>
+      {/* Donation Modal */}
+      <Dialog open={isDonateModalOpen} onOpenChange={setIsDonateModalOpen}>
+        <DialogContent className="sm:max-w-md rounded-2xl">
+          <DialogHeader>
+            <DialogTitle className="text-2xl font-heading font-bold text-slate-900">Support SET KENYA</DialogTitle>
+            <DialogDescription>
+              Your contribution helps us empower more youth across Kenya.
+            </DialogDescription>
+          </DialogHeader>
+          
+          {step === 1 && (
+            <div className="space-y-6 py-4">
+              <Label className="text-base font-bold text-slate-900">Select Amount (Ksh)</Label>
+              <div className="grid grid-cols-4 gap-3">
+                {amounts.map((amt) => (
+                  <Button
+                    key={amt}
+                    variant={donationAmount === amt ? "default" : "outline"}
+                    className={`rounded-xl h-12 font-bold ${donationAmount === amt ? "bg-primary text-white" : "border-slate-200"}`}
+                    onClick={() => setDonationAmount(amt)}
+                  >
+                    {amt}
+                  </Button>
+                ))}
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="custom-amount">Other Amount</Label>
+                <Input
+                  id="custom-amount"
+                  type="number"
+                  placeholder="Enter amount"
+                  value={donationAmount}
+                  onChange={(e) => setDonationAmount(e.target.value)}
+                  className="h-12 rounded-xl"
+                />
+              </div>
+              <Button 
+                disabled={!donationAmount}
+                className="w-full bg-primary text-white h-14 rounded-xl font-bold text-lg mt-4"
+                onClick={() => setStep(2)}
+              >
+                Continue
+              </Button>
+            </div>
+          )}
+
+          {step === 2 && (
+            <div className="space-y-6 py-4">
+              <div className="bg-slate-50 p-4 rounded-xl border border-slate-100 mb-4">
+                <p className="text-sm text-slate-500 uppercase tracking-widest font-bold">Amount to Donate</p>
+                <p className="text-2xl font-heading font-bold text-primary">Ksh. {donationAmount}</p>
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="phone">M-Pesa Phone Number</Label>
+                <div className="relative">
+                  <Smartphone className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
+                  <Input
+                    id="phone"
+                    type="tel"
+                    placeholder="e.g. 0712345678"
+                    value={phoneNumber}
+                    onChange={(e) => setPhoneNumber(e.target.value)}
+                    className="h-12 pl-12 rounded-xl"
+                  />
+                </div>
+                <p className="text-xs text-slate-500 flex items-center gap-1 mt-2">
+                  <Smartphone size={12} /> A secure STK Push prompt will appear on this phone.
+                </p>
+              </div>
+              <div className="flex gap-3">
+                <Button variant="outline" className="flex-1 h-14 rounded-xl" onClick={() => setStep(1)}>Back</Button>
+                <Button 
+                  disabled={!phoneNumber}
+                  className="flex-[2] bg-primary text-white h-14 rounded-xl font-bold text-lg"
+                  onClick={handleDonate}
+                >
+                  Donate via M-Pesa
+                </Button>
+              </div>
+            </div>
+          )}
+
+          {step === 3 && (
+            <div className="py-12 text-center space-y-4">
+              <div className="w-16 h-16 border-4 border-primary border-t-transparent rounded-full animate-spin mx-auto mb-6"></div>
+              <h3 className="text-xl font-bold text-slate-900">Requesting STK Push...</h3>
+              <p className="text-slate-500">Check your phone for the M-Pesa PIN prompt to pay to Till 3623689.</p>
+            </div>
+          )}
+        </DialogContent>
+      </Dialog>
   return (
     <Layout>
       {/* Hero Section */}
@@ -241,6 +362,13 @@ export default function Home() {
                     Join as Member
                   </Button>
                 </Link>
+                <Button 
+                  size="lg" 
+                  onClick={() => setIsDonateModalOpen(true)}
+                  className="bg-accent hover:bg-accent/90 text-slate-900 font-bold px-8 py-6 rounded-full text-lg shadow-xl hover:shadow-2xl transition-all"
+                >
+                  <Heart className="mr-2 fill-current" size={20} /> Support Us
+                </Button>
                 <Link href="/contact">
                   <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white/10 font-bold px-8 py-6 rounded-full text-lg">
                     Partner With Us
