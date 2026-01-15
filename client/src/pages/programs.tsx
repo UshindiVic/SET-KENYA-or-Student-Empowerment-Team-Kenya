@@ -7,6 +7,7 @@ import highSchoolImage from "@assets/Debbie1_1768516603050.jpg";
 import summitImage from "@assets/ES_main_1768516829861.jpg";
 import bootcampImage from "@assets/joo_2_1768517022201.jpg";
 import cleanupImage from "@assets/cleanup_1768517623653.jpg";
+import sportsImage from "@assets/games_1768517969389.jpg";
 
 export default function Programs() {
   const programs = [
@@ -44,6 +45,13 @@ export default function Programs() {
       description: "Instilling a sense of responsibility and servant leadership through regular community service initiatives. Our market cleanup exercises mobilize youth to take pride in their local environment, promoting hygiene and sustainable living while building stronger community bonds.",
       outcomes: ["Servant Leadership", "Community Bonding", "Environmental Awareness", "Civic Duty"],
       image: cleanupImage
+    },
+    {
+      title: "Sports & Talent Development",
+      category: "Youth Engagement",
+      description: "Leveraging the power of sports to foster teamwork, discipline, and healthy competition. Our sports programs provide a platform for young people to showcase their athletic talents while engaging in character-building workshops that promote mental wellness and social cohesion.",
+      outcomes: ["Teamwork & Discipline", "Talent Showcasing", "Mental Wellness", "Social Cohesion"],
+      image: sportsImage
     }
   ];
 
