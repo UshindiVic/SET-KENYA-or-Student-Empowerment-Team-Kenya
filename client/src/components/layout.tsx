@@ -136,7 +136,7 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-slate-400">
                 <MapPin className="shrink-0 mt-1" size={18} />
-                <span>Nairobi, Kenya<br/>Westlands, P.O. Box 40123</span>
+                <span>P.O. Box 62000 - 00200, NAIROBI<br/>Juja Square</span>
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <Phone className="shrink-0" size={18} />

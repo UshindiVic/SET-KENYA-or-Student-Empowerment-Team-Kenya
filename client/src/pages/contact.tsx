@@ -30,7 +30,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Visit Us</h4>
-                    <p className="text-slate-600">Vision Plaza, 4th Floor<br/>Mombasa Road, Nairobi, Kenya</p>
+                    <p className="text-slate-600">Juja Square<br/>P.O. Box 62000 - 00200, NAIROBI</p>
                   </div>
                 </div>
 
