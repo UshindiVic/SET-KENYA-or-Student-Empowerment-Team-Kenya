@@ -3,6 +3,8 @@ import { Menu, X, Facebook, Twitter, Instagram, Linkedin, ChevronRight, Mail, Ph
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 
+import logo from "@assets/SET_LOGO_1768507340247.png";
+
 const NavLink = ({ href, children }: { href: string; children: React.ReactNode }) => {
   const [location] = useLocation();
   const isActive = location === href;
@@ -32,13 +34,18 @@ const Navbar = () => {
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${isScrolled ? "bg-white/90 backdrop-blur-md shadow-sm py-4" : "bg-transparent py-6"}`}>
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/">
-          <a className="flex items-center gap-2">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
-              S
+          <a className="flex items-center gap-3 group">
+            <div className="w-12 h-12 overflow-hidden rounded-lg bg-white p-1 shadow-sm transition-transform group-hover:scale-105">
+              <img src={logo} alt="SET KENYA Logo" className="w-full h-full object-contain" />
             </div>
-            <span className={`text-xl font-heading font-bold tracking-tight ${isScrolled ? "text-gray-900" : "text-gray-900 lg:text-white"}`}>
-              SET KENYA
-            </span>
+            <div className="flex flex-col">
+              <span className={`text-lg font-heading font-bold tracking-tight leading-none ${isScrolled ? "text-gray-900" : "text-gray-900 lg:text-white"}`}>
+                SET KENYA
+              </span>
+              <span className={`text-[10px] font-medium tracking-widest uppercase opacity-70 ${isScrolled ? "text-gray-600" : "text-gray-600 lg:text-white"}`}>
+                Setting the Pace
+              </span>
+            </div>
           </a>
         </Link>
 
@@ -94,11 +101,14 @@ const Footer = () => {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-1">
-            <div className="flex items-center gap-2 mb-6">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">
-                S
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-12 h-12 overflow-hidden rounded-lg bg-white p-1">
+                <img src={logo} alt="SET KENYA Logo" className="w-full h-full object-contain" />
               </div>
-              <span className="text-xl font-heading font-bold">SET KENYA</span>
+              <div className="flex flex-col">
+                <span className="text-lg font-heading font-bold leading-none">SET KENYA</span>
+                <span className="text-[10px] font-medium tracking-widest uppercase text-slate-400">Setting the Pace</span>
+              </div>
             </div>
             <p className="text-slate-400 mb-6 leading-relaxed">
               Empowering the next generation of Kenyan leaders through mentorship, governance, and capacity building.
