@@ -1,0 +1,201 @@
+import { Layout } from "@/components/layout";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { ArrowRight, Users, GraduationCap, Globe, CheckCircle2 } from "lucide-react";
+import { Link } from "wouter";
+import heroImage from "@assets/generated_images/group_of_young_african_leaders_in_a_modern_collaborative_space.png";
+import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
+
+export default function Home() {
+  return (
+    <Layout>
+      {/* Hero Section */}
+      <section className="relative h-[90vh] flex items-center overflow-hidden">
+        {/* Background Image with Overlay */}
+        <div className="absolute inset-0 z-0">
+          <img 
+            src={heroImage} 
+            alt="Youth leaders collaborating" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/60 to-transparent"></div>
+        </div>
+
+        <div className="container mx-auto px-4 md:px-6 relative z-10 pt-20">
+          <div className="max-w-3xl animate-in slide-in-from-left-10 duration-700 fade-in">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-secondary font-bold text-sm mb-6 backdrop-blur-sm">
+              <span className="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+              Leading the Future of Kenya
+            </div>
+            <h1 className="text-5xl md:text-7xl font-heading font-bold text-white leading-[1.1] mb-6">
+              Empowering <span className="text-primary">Youth</span> to Lead with Purpose
+            </h1>
+            <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-xl leading-relaxed">
+              SET KENYA is building a generation of ethical, competent, and visionary leaders through mentorship, governance training, and community impact.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Link href="/get-involved">
+                <Button size="lg" className="bg-secondary hover:bg-secondary/90 text-white font-bold text-lg px-8 py-6 rounded-full">
+                  Join the Movement
+                </Button>
+              </Link>
+              <Link href="/about">
+                <Button size="lg" variant="outline" className="bg-white/5 border-white/30 text-white hover:bg-white/10 font-medium text-lg px-8 py-6 rounded-full backdrop-blur-sm">
+                  Learn More
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Snapshot / Mission */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
+            <div className="relative">
+              <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl">
+                <img src={programImage} alt="Mentorship Session" className="w-full h-full object-cover" />
+              </div>
+              <div className="absolute -bottom-10 -right-10 bg-primary p-8 rounded-xl shadow-xl hidden md:block max-w-xs">
+                <p className="text-white font-bold text-lg italic">
+                  "Leadership is not a position or a title, it is action and example."
+                </p>
+              </div>
+            </div>
+            <div>
+              <h4 className="text-secondary font-bold uppercase tracking-wider mb-2">Who We Are</h4>
+              <h2 className="text-4xl md:text-5xl font-heading font-bold text-slate-900 mb-6">
+                Cultivating Credibility & Structure in Leadership
+              </h2>
+              <p className="text-slate-600 text-lg mb-6 leading-relaxed">
+                Student Empowerment Team Kenya (SET KENYA) is more than an organization; it is a catalyst for transformation. We bridge the gap between academic potential and real-world impact.
+              </p>
+              <ul className="space-y-4 mb-8">
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="text-primary shrink-0 mt-1" />
+                  <span className="text-slate-700 font-medium">Structured Mentorship Programs</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="text-primary shrink-0 mt-1" />
+                  <span className="text-slate-700 font-medium">Governance & Policy Training</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 className="text-primary shrink-0 mt-1" />
+                  <span className="text-slate-700 font-medium">Community-Centered Impact Projects</span>
+                </li>
+              </ul>
+              <Link href="/about">
+                <Button variant="ghost" className="text-primary hover:text-primary/80 font-bold p-0 text-lg group">
+                  Read our full story <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Core Programs Preview */}
+      <section className="py-24 bg-slate-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <h2 className="text-4xl font-heading font-bold text-slate-900 mb-4">Our Programs</h2>
+            <p className="text-slate-600 text-lg">
+              We design initiatives that equip young people with the tools they need to succeed in leadership, career, and civic duty.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                icon: <GraduationCap className="w-8 h-8 text-primary" />,
+                title: "Campus Leadership",
+                desc: "Training student leaders in governance, accountability, and ethical management across universities."
+              },
+              {
+                icon: <Users className="w-8 h-8 text-secondary" />,
+                title: "Mentorship Circle",
+                desc: "Connecting students with industry professionals and alumni for career guidance and life coaching."
+              },
+              {
+                icon: <Globe className="w-8 h-8 text-blue-600" />,
+                title: "Civic Engagement",
+                desc: "Mobilizing youth to participate in policy making, community service, and national development discourse."
+              }
+            ].map((program, i) => (
+              <Card key={i} className="border-none shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <CardContent className="p-8">
+                  <div className="w-14 h-14 rounded-full bg-slate-100 flex items-center justify-center mb-6">
+                    {program.icon}
+                  </div>
+                  <h3 className="text-2xl font-bold text-slate-900 mb-3">{program.title}</h3>
+                  <p className="text-slate-600 mb-6 leading-relaxed">
+                    {program.desc}
+                  </p>
+                  <Link href="/programs">
+                    <span className="text-primary font-bold cursor-pointer hover:underline">Learn details &rarr;</span>
+                  </Link>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Impact Stats */}
+      <section className="py-20 bg-primary text-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+              <div className="text-5xl font-heading font-bold mb-2">50+</div>
+              <div className="text-primary-foreground/80 font-medium">Partner Institutions</div>
+            </div>
+            <div>
+              <div className="text-5xl font-heading font-bold mb-2">2k+</div>
+              <div className="text-primary-foreground/80 font-medium">Students Mentored</div>
+            </div>
+            <div>
+              <div className="text-5xl font-heading font-bold mb-2">47</div>
+              <div className="text-primary-foreground/80 font-medium">Counties Reached</div>
+            </div>
+            <div>
+              <div className="text-5xl font-heading font-bold mb-2">10+</div>
+              <div className="text-primary-foreground/80 font-medium">Years of Impact</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="bg-slate-900 rounded-3xl p-12 md:p-20 text-center relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-secondary/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+            <div className="absolute bottom-0 left-0 w-64 h-64 bg-primary/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+            
+            <div className="relative z-10 max-w-2xl mx-auto">
+              <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6">
+                Ready to Make a Difference?
+              </h2>
+              <p className="text-slate-300 text-lg mb-8">
+                Whether you're a student looking to lead, or a partner looking to support, there is a place for you at SET KENYA.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <Link href="/get-involved">
+                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold px-8 py-6 rounded-full text-lg">
+                    Join as Member
+                  </Button>
+                </Link>
+                <Link href="/contact">
+                  <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white/10 font-bold px-8 py-6 rounded-full text-lg">
+                    Partner With Us
+                  </Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </Layout>
+  );
+}
