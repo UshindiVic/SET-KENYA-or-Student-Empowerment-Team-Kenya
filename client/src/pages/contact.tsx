@@ -40,7 +40,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Email Us</h4>
-                    <p className="text-slate-600">info@setkenya.org<br/>partnerships@setkenya.org</p>
+                    <p className="text-slate-600">setkenya@gmail.com</p>
                   </div>
                 </div>
 
@@ -50,7 +50,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Call Us</h4>
-                    <p className="text-slate-600">+254 700 123 456<br/>+254 722 987 654</p>
+                    <p className="text-slate-600">0758 276 409</p>
                   </div>
                 </div>
               </div>

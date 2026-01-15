@@ -1,10 +1,13 @@
 import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Users, GraduationCap, Globe, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Users, GraduationCap, Globe, CheckCircle2, CalendarDays, MapPin } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 import { Link } from "wouter";
 import heroImage from "@assets/generated_images/group_of_young_african_leaders_in_a_modern_collaborative_space.png";
 import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
+
+import eventImage from "@assets/ELEVATE_SUMMIT_2026_1768512945340.png";
 
 export default function Home() {
   return (
@@ -25,18 +28,18 @@ export default function Home() {
           <div className="max-w-3xl animate-in slide-in-from-left-10 duration-700 fade-in">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-accent font-bold text-sm mb-6 backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
-              Leading the Future of Kenya
+              The Elevate Summit 2026 • March 21st
             </div>
             <h1 className="text-5xl md:text-7xl font-heading font-bold text-white leading-[1.1] mb-6">
               Empowering <span className="text-secondary">Youth</span> to Lead with Purpose
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-xl leading-relaxed">
-              SET KENYA is building a generation of ethical, competent, and visionary leaders through mentorship, governance training, and community impact.
+              Equipping the Youth as Thought Leaders in Business, Innovation and Leadership. Join us at iPIC for Edition 2 of The Elevate Summit.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/get-involved">
                 <Button size="lg" className="bg-secondary hover:bg-secondary/90 text-white font-bold text-lg px-8 py-6 rounded-full">
-                  Join the Movement
+                  Register for Summit
                 </Button>
               </Link>
               <Link href="/about">
@@ -44,6 +47,58 @@ export default function Home() {
                   Learn More
                 </Button>
               </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Upcoming Event Feature */}
+      <section className="py-16 bg-white border-b border-slate-100">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="bg-primary/5 rounded-3xl p-8 md:p-12 flex flex-col lg:flex-row items-center gap-12 border border-primary/10">
+            <div className="w-full lg:w-1/2">
+              <img src={eventImage} alt="The Elevate Summit 2026" className="w-full h-auto rounded-2xl shadow-2xl" />
+            </div>
+            <div className="w-full lg:w-1/2">
+              <Badge className="mb-4 bg-secondary text-white border-none">Upcoming Event</Badge>
+              <h2 className="text-4xl font-heading font-bold text-slate-900 mb-4">The Elevate Summit 2026</h2>
+              <p className="text-xl font-bold text-primary mb-6">Equipping the Youth as Thought Leaders in Business, Innovation and Leadership</p>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm shrink-0"><CalendarDays size={20} /></div>
+                  <div>
+                    <p className="text-sm text-slate-500 font-medium">Date & Time</p>
+                    <p className="font-bold text-slate-900">Sat, March 21st, 2026<br/>9:00 AM - 4:00 PM</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm shrink-0"><MapPin size={20} /></div>
+                  <div>
+                    <p className="text-sm text-slate-500 font-medium">Location</p>
+                    <p className="font-bold text-slate-900">iPIC Centre<br/>Nairobi, Kenya</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-3 mb-8">
+                <p className="font-bold text-slate-900">What to Expect:</p>
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 text-slate-600">
+                  <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-secondary" /> Keynote sessions</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-secondary" /> Panel Discussions</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-secondary" /> Life conversations</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-secondary" /> High-value networking</li>
+                </ul>
+              </div>
+
+              <div className="flex items-center gap-6 p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                <div>
+                  <p className="text-sm text-slate-500 uppercase tracking-widest font-bold">Ticket Price</p>
+                  <p className="text-3xl font-heading font-bold text-slate-900">Ksh. 500</p>
+                </div>
+                <Button size="lg" className="flex-grow bg-primary hover:bg-primary/90 text-white font-bold h-14 rounded-xl">Register Now</Button>
+              </div>
+              <p className="text-center mt-4 text-sm text-slate-500 font-medium">Deadline: 18th March 2026</p>
             </div>
           </div>
         </div>
