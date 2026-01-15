@@ -6,7 +6,7 @@ import victorImage from "@assets/IMG_2904-Photoroom_1768513659093.png";
 import joyceImage from "@assets/IMG-20251222-WA0126_1768518102618.jpg";
 import mosesImage from "@assets/musir_1768518169453.png";
 import abigaelImage from "@assets/WhatsApp_Image_2026-01-16_at_02.14.53_1768518927031.jpeg";
-import stacyImage from "@assets/STACY_1768519910706.jpg";
+import stacyImage from "@assets/STACY_1768520288054.jpg";
 
 export default function About() {
   const leaders = [
@@ -101,10 +101,8 @@ export default function About() {
                             alt={leader.name} 
                             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" 
                             style={{ 
-                              filter: "brightness(1.18) contrast(1.05)",
-                              objectPosition: "50% 24%",
-                              transform: "scale(2.2)",
-                              transformOrigin: "50% 24%"
+                              filter: "brightness(1.1) contrast(1.05)",
+                              objectPosition: "50% 20%"
                             }}
                           />
                         </div>
