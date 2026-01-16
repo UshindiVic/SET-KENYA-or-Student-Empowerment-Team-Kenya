@@ -8,6 +8,8 @@ import mosesImage from "@assets/musir_1768518169453.png";
 import abigaelImage from "@assets/WhatsApp_Image_2026-01-16_at_02.14.53_1768518927031.jpeg";
 import stacyImage from "@assets/STACY_1768520288054.jpg";
 import clayImage from "@assets/clay_1768520492843.jpg";
+import esOutImage from "@assets/ES_out_1768522077607.jpg";
+import graduandsImage from "@assets/GRADUANDS_TRIBUTE_1768522097791.jpg";
 
 export default function About() {
   const leaders = [
@@ -74,8 +76,12 @@ export default function About() {
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4">
-            <div className="bg-slate-200 rounded-2xl h-64 w-full"></div>
-            <div className="bg-slate-300 rounded-2xl h-64 w-full mt-12"></div>
+            <div className="rounded-2xl overflow-hidden shadow-xl h-64 border border-slate-200">
+              <img src={esOutImage} alt="SET KENYA Team" className="w-full h-full object-cover" />
+            </div>
+            <div className="rounded-2xl overflow-hidden shadow-xl h-64 border border-slate-200 mt-12">
+              <img src={graduandsImage} alt="Graduation Celebration" className="w-full h-full object-cover" />
+            </div>
           </div>
         </div>
       </section>

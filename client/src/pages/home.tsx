@@ -1,3 +1,4 @@
+import React, { useState } from "react";
 import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -8,7 +9,6 @@ import heroImage from "@assets/generated_images/group_of_young_african_leaders_i
 import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
 
 import eventImage from "@assets/ELEVATE_SUMMIT_2026_1768512945340.png";
-import { useState } from "react";
 import {
   Dialog,
   DialogContent,
