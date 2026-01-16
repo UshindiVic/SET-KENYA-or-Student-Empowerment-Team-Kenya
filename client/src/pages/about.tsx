@@ -65,13 +65,13 @@ export default function About() {
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-6">Our Story</h2>
             <div className="space-y-4 text-lg text-slate-600 leading-relaxed">
               <p>
-                Founded in 2015, Student Empowerment Team Kenya began as a small initiative in a single university campus. We recognized a gap: students were graduating with degrees but lacking the soft skills, networks, and leadership acumen required to navigate the professional world.
+                Our journey began in 2011 at Jomo Kenyatta University of Agriculture and Technology (JKUAT). Originally founded as a club known as WESO JKUAT Associates (WESET), our primary mission was to reach out to high school students in Western Kenya to address the low university transition rates in the region.
               </p>
               <p>
-                Over the years, we have grown into a national movement. We have partnered with dozens of institutions, trained thousands of student leaders, and launched initiatives that have directly impacted communities across the country.
+                What started as a focused regional initiative quickly grew in vision. In 2017, the organization was formally registered as Student Empowerment Team Kenya (SET KENYA), broadening its scope to empower youth across the entire nation through structured leadership development, mentorship, and civic engagement.
               </p>
               <p>
-                Today, SET KENYA stands as a beacon of hope and structure, proving that when youth are given the right platform, they can drive meaningful change.
+                Today, SET KENYA stands as a beacon of hope and structure, bridging the gap between academic potential and real-world impact for thousands of students across all 47 counties.
               </p>
             </div>
           </div>
