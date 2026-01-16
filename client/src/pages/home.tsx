@@ -234,7 +234,7 @@ export default function Home() {
               </div>
               <div className="absolute -bottom-10 -right-10 bg-primary p-8 rounded-xl shadow-xl hidden md:block max-w-xs">
                 <p className="text-white font-bold text-lg italic">
-                  "Leadership is not a position or a title, it is action and example."
+                  "When a generation is mentored and equipped right, a nation strong is built."
                 </p>
               </div>
             </div>
