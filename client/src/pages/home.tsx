@@ -9,6 +9,7 @@ import heroImage from "@assets/generated_images/group_of_young_african_leaders_i
 import programImage from "@assets/generated_images/african_youth_mentorship_workshop_session.png";
 
 import eventImage from "@assets/ELEVATE_SUMMIT_2026_1768512945340.png";
+import vihigaImage from "@assets/vihiga_1_1768523847716.jpg";
 import {
   Dialog,
   DialogContent,
@@ -318,24 +319,34 @@ export default function Home() {
       </section>
 
       {/* Impact Stats */}
-      <section className="py-20 bg-primary text-white">
-        <div className="container mx-auto px-4 md:px-6">
+      <section className="py-24 relative overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img 
+            src={vihigaImage} 
+            alt="SET KENYA Impact in Vihiga" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-primary/90 mix-blend-multiply"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-primary/50 to-primary"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <div className="text-5xl font-heading font-bold mb-2">50+</div>
-              <div className="text-primary-foreground/80 font-medium">Partner Institutions</div>
+            <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-100">
+              <div className="text-5xl md:text-6xl font-heading font-bold text-white mb-2">50+</div>
+              <div className="text-white/80 font-medium tracking-wide uppercase text-sm">Partner Institutions</div>
             </div>
-            <div>
-              <div className="text-5xl font-heading font-bold mb-2">20k+</div>
-              <div className="text-primary-foreground/80 font-medium">Students Mentored</div>
+            <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-200">
+              <div className="text-5xl md:text-6xl font-heading font-bold text-white mb-2">20k+</div>
+              <div className="text-white/80 font-medium tracking-wide uppercase text-sm">Students Mentored</div>
             </div>
-            <div>
-              <div className="text-5xl font-heading font-bold mb-2">47</div>
-              <div className="text-primary-foreground/80 font-medium">Counties Reached</div>
+            <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-300">
+              <div className="text-5xl md:text-6xl font-heading font-bold text-white mb-2">47</div>
+              <div className="text-white/80 font-medium tracking-wide uppercase text-sm">Counties Reached</div>
             </div>
-            <div>
-              <div className="text-5xl font-heading font-bold mb-2">10+</div>
-              <div className="text-primary-foreground/80 font-medium">Years of Impact</div>
+            <div className="animate-in fade-in slide-in-from-bottom-4 duration-500 delay-400">
+              <div className="text-5xl md:text-6xl font-heading font-bold text-white mb-2">10+</div>
+              <div className="text-white/80 font-medium tracking-wide uppercase text-sm">Years of Impact</div>
             </div>
           </div>
         </div>
