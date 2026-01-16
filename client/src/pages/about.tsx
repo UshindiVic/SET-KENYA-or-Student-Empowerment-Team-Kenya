@@ -65,7 +65,7 @@ export default function About() {
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-slate-900 mb-6">Our Story</h2>
             <div className="space-y-4 text-lg text-slate-600 leading-relaxed">
               <p>
-                Our journey began in 2011 at Jomo Kenyatta University of Agriculture and Technology (JKUAT). Originally founded as a club known as WESO JKUAT Associates (WESET), our primary mission was to reach out to high school students in Western Kenya to address the low university transition rates in the region.
+                Our journey began in 2011 at Jomo Kenyatta University of Agriculture and Technology (JKUAT). Founded as a club called WESET by WESO JKUAT Associates, our primary mission was to reach out to high school students in Western Kenya to address the low university transition rates in the region.
               </p>
               <p>
                 What started as a focused regional initiative quickly grew in vision. In 2017, the organization was formally registered as Student Empowerment Team Kenya (SET KENYA), broadening its scope to empower youth across the entire nation through structured leadership development, mentorship, and civic engagement.
