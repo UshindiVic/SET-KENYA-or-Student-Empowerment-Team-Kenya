@@ -234,7 +234,7 @@ export default function Home() {
               </div>
               <div className="absolute -bottom-10 -right-10 bg-primary p-8 rounded-xl shadow-xl hidden md:block max-w-xs">
                 <p className="text-white font-bold text-lg italic">
-                  "When a generation is mentored and equipped right, a nation strong is built."
+                  "When a generation is mentored and equipped right, a strong nation is built."
                 </p>
               </div>
             </div>
