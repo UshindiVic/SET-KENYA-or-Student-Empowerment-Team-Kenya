@@ -8,6 +8,23 @@ import { Link } from "wouter";
 export default function News() {
   const newsItems = [
     {
+      id: 0,
+      title: "SET Kenya Pad a Girl Initiative - Thiririka Comprehensive School Outreach",
+      date: "Jan 21, 2026",
+      category: "Community Outreach",
+      summary: "Empowering 341 primary school girls and 300+ boys with leadership mentoring and sanitary towel donations in partnership with Curve Girls Pad Initiative.",
+      image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=800",
+      content: `Yesterday, the Student Empowerment Team Kenya was at Thiririka Primary with the Curve Girls Pad Initiative. We reached out to 341 Primary school girls and over 300 boys. They were empowered and we also donated Sanitary towels to our beloved girls.
+
+SET Kenya continues to set the pace and impact the younger generation through mentoring and empowering them to be reliable members of the society.
+
+Gratitude to the almighty God, to all SET KENYA delegates, partners, alumni & associates - for choosing to support our girls through your contributions, in-kind support, physical presence, and for believing in the vision. Your efforts have impacted a Kenyan Girl today!
+
+Great thanks to Curve Girls Pad Initiative, SCOPHeroes, YBGF, and all other stakeholders that wholeheartedly chose to participate out of good will. May God bless you.
+
+We are on a mission to reach out to communities. #SettingThePace`,
+    },
+    {
       id: 1,
       title: "SET KENYA Launches National Mentorship Drive 2026",
       date: "Jan 15, 2026",
