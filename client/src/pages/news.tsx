@@ -13,7 +13,8 @@ export default function News() {
       date: "Jan 21, 2026",
       category: "Community Outreach",
       summary: "Empowering 341 primary school girls and 300+ boys with leadership mentoring and sanitary towel donations in partnership with Curve Girls Pad Initiative.",
-      image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=800",
+      image: "/attached_assets/_MG_7900_1769057527195.JPG",
+      additionalImages: ["/attached_assets/_MG_7890_1769057527193.JPG"],
       content: `Yesterday, the Student Empowerment Team Kenya was at Thiririka Primary with the Curve Girls Pad Initiative. We reached out to 341 Primary school girls and over 300 boys. They were empowered and we also donated Sanitary towels to our beloved girls.
 
 SET Kenya continues to set the pace and impact the younger generation through mentoring and empowering them to be reliable members of the society.
