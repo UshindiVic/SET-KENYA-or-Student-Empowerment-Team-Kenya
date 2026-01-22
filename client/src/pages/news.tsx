@@ -10,7 +10,7 @@ export default function News() {
     {
       id: 0,
       title: "SET Kenya Pad a Girl Initiative - Thiririka Comprehensive School Outreach",
-      date: "Jan 21, 2026",
+      date: "Jan 16, 2026",
       category: "Community Outreach",
       summary: "Empowering 341 primary school girls and 300+ boys with leadership mentoring and sanitary towel donations in partnership with Curve Girls Pad Initiative.",
       image: "/attached_assets/_MG_7900_1769057527195.JPG",
